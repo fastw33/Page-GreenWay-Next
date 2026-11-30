@@ -903,7 +903,6 @@ export function getOrganizationJsonLd(localeInput: string) {
 }
 
 export function getSitemapEntries(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-08-10T00:00:00.000Z");
   const basePages: SeoPage[] = [
     "home",
     "about",
@@ -921,7 +920,6 @@ export function getSitemapEntries(): MetadataRoute.Sitemap {
         languages: getPageAlternates(page),
       },
       changeFrequency: "weekly" as const,
-      lastModified,
       priority:
         page === "home"
           ? 1
@@ -943,7 +941,6 @@ export function getSitemapEntries(): MetadataRoute.Sitemap {
           languages: getCountryAlternates(route),
         },
         changeFrequency: "monthly" as const,
-        lastModified,
         priority: route.priority,
         url: absoluteUrl(localizedPath(locale, `/about/${slug}`)),
       };
@@ -959,7 +956,6 @@ export function getSitemapEntries(): MetadataRoute.Sitemap {
           languages: getMaterialAlternates(route),
         },
         changeFrequency: "weekly" as const,
-        lastModified,
         priority: route.priority,
         url: absoluteUrl(localizedPath(locale, `/${slug}`)),
       };
@@ -975,7 +971,6 @@ export function getSitemapEntries(): MetadataRoute.Sitemap {
           languages: getSeoLandingAlternates(route),
         },
         changeFrequency: "weekly" as const,
-        lastModified,
         priority: route.priority,
         url: absoluteUrl(localizedPath(locale, `/${slug}`)),
       };

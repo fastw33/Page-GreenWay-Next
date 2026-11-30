@@ -1,3 +1,5 @@
+export const materialRoutePrefix = "/materiales";
+
 export const localizedMaterialSlugs = [
   { enSlug: "tungsten", esSlug: "tungsteno" },
   { enSlug: "tungsten-carbide", esSlug: "carburo-de-tungsteno" },

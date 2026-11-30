@@ -17,6 +17,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/en/contact",
+        destination: "/en/contacto",
+        permanent: true,
+      },
+      {
         destination:
           "/countries/estados-unidos/silicon-valley/silicon-valley-microsoft-portrait-04.webp",
         permanent: true,
