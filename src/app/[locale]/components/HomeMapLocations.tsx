@@ -50,8 +50,8 @@ const fallbackCopy: Record<"en" | "es", MapLocationsCopy> = {
         address: ["10049 NW 89th Ave unit 4", "Medley, FL 33178"],
         directionsUrl: miamiDirections,
         mapUrl: miamiMap,
-        phone: "+573028583784",
-        phoneHref: "tel:+573028583784",
+        phone: "+1 (954) 613-2825",
+        phoneHref: "tel:+19546132825",
         title: "Miami - Warehouse",
       },
       {
@@ -73,8 +73,8 @@ const fallbackCopy: Record<"en" | "es", MapLocationsCopy> = {
         address: ["10049 NW 89th Ave unit 4", "Medley, FL 33178"],
         directionsUrl: miamiDirections,
         mapUrl: miamiMap,
-        phone: "+573028583784",
-        phoneHref: "tel:+573028583784",
+        phone: "+1 (954) 613-2825",
+        phoneHref: "tel:+19546132825",
         title: "Miami - Warehouse",
       },
       {

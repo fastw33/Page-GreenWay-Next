@@ -798,7 +798,7 @@ export function getOrganizationJsonLd(localeInput: string) {
               locale === "en"
                 ? "Industrial metal purchasing"
                 : "Compra de metales industriales",
-            telephone: "+573028583784",
+            telephone: "+19546132825",
           },
           {
             "@type": "ContactPoint",
@@ -822,7 +822,7 @@ export function getOrganizationJsonLd(localeInput: string) {
         knowsAbout: baseKeywords[locale],
         logo: absoluteUrl("/brand/greenway-logo-full-transparent.png"),
         name: siteName,
-        telephone: "+573028583784",
+        telephone: "+19546132825",
         sameAs: ["https://www.instagram.com/greenwayllc/"],
         slogan:
           locale === "en"
